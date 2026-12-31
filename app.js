@@ -3,7 +3,7 @@
    ========================================================= */
 
 const GAS_API_URL =
-  "https://script.google.com/macros/s/AKfycbxIJ6mZdvWCrva4nR2LdRpNN8kuHQqYneDp2ngumBhStIJ2x6zGwIoLuShQ8BPu2IKolg/exec";
+  "https://script.google.com/macros/s/AKfycbzIP3oxPKmgrrcKhmOmmD1z5zZVuVzsCU6g-xEDKTuDSI5HQVvKlFJalr_Cc5Z2yJCA7Q/exec";
 
 // Shared global state (Part 2 in Step 3 will plug directly into this)
 window.AirSenseState = {
