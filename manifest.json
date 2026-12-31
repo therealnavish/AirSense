@@ -1,0 +1,19 @@
+{
+  "name": "AirSense",
+  "short_name": "AirSense",
+  "description": "Real-time Air Quality, CPCB Comparison & Soil Research Console",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#F4F9F5",
+  "theme_color": "#1E8E3E",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
