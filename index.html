@@ -666,5 +666,10 @@
 
   <!-- Padi 2 & 3-la create panna pora Live Logic file -->
   <script src="app.js" defer></script>
+<script>
+    if ("serviceWorker" in navigator) {
+      navigator.serviceWorker.register("./sw.js");
+    }
+  </script>
 </body>
 </html>
